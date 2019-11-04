@@ -1,2 +1,1 @@
-#j2team_share
-#RuanyuJian
+j2team share
